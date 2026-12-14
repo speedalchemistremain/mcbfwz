@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+target/
+.env
+.env.local
+*.log
+.DS_Store
+program/target/
+keys/*.json
+# A local validator's ledger is thrown away with the session; its addresses mean nothing to anyone else.
+deployments/localnet.json

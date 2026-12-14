@@ -1,0 +1,52 @@
+{
+  "name": "@flock/sdk",
+  "version": "0.1.0",
+  "description": "Client for the Flock index engine on Solana: read an index, issue and redeem in kind, and bid into rebalance auctions",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^3.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "homepage": "https://github.com/nirholas/flock-protocol#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/flock-protocol.git",
+    "directory": "packages/sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/flock-protocol/issues"
+  },
+  "keywords": [
+    "solana",
+    "index-fund",
+    "defi",
+    "rust",
+    "dutch-auction",
+    "rebalancing",
+    "spl-token",
+    "in-kind-issuance"
+  ]
+}

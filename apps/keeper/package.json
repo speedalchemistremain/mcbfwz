@@ -1,0 +1,46 @@
+{
+  "name": "@flock/keeper",
+  "version": "0.1.0",
+  "description": "Keeper for Flock indexes: accrues fees, closes expired auctions, and bids the ones that are worth bidding",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "flock-keeper": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "tsx src/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@flock/sdk": "workspace:*",
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^3.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "homepage": "https://github.com/nirholas/flock-protocol#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/flock-protocol.git",
+    "directory": "apps/keeper"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/flock-protocol/issues"
+  },
+  "keywords": [
+    "solana",
+    "index-fund",
+    "defi",
+    "rust",
+    "dutch-auction",
+    "rebalancing",
+    "spl-token",
+    "in-kind-issuance"
+  ]
+}
